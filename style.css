@@ -1,0 +1,47 @@
+body{
+    background-color: black;
+}
+
+#main{
+    width: 75%;
+    height: 90vh;
+    border: 8px wheat solid;
+    margin: auto;
+    background-color: rgba(192, 216, 240, 0.447);
+    margin-top: 42px;
+
+}
+div > div{
+    width: 25%;
+    height: 50vh;
+    border: 1px black solid;
+    display: inline-block;
+    margin-left: 53px;
+    box-shadow: -13px 10px rgba(222, 176, 176, 0.379);
+    background-color: white;
+}
+#jey1{
+    text-align: center;
+    padding-top: 70px;
+}
+img{
+    width: 50px;
+    height: 50px;
+    margin-left: 80px;
+  
+    margin-top: 30px;
+}
+.hey{
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+button{
+    border-radius: 25px;
+    background-color: black;
+    color: aqua;
+    margin-left:48px ;
+    width: 140px;
+    height: 15%;
+}
